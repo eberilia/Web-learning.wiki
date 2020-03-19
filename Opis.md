@@ -1,4 +1,4 @@
-**Skład grupy:** Aleksandra Szura, Katarzyna Szymańska
+**Skład grupy:** Aleksandra Szura, Katarzyna Szymańska/br
 **Temat projektu:** Nauka poprzez quizy
 **Rodzaj aplikacji:** Webowa
 **Języki programowania:** C#
